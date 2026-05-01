@@ -1,0 +1,16 @@
+{
+  "name": "bluffberm",
+  "version": "1.0.0",
+  "description": "A mountain biking bluff button powered by Gemini phrase generation and TTS.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.31.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1"
+  }
+}

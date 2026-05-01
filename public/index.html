@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BluffBerm</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-label="BluffBerm soundboard">
+        <div class="hero-copy">
+          <p class="eyebrow">One-click trail credibility</p>
+          <h1>BluffBerm</h1>
+          <p class="tagline">Fake it till you make the rock garden.</p>
+        </div>
+
+        <div class="bluff-panel">
+          <div class="readout" aria-live="polite">
+            <span class="status" id="status">Ready in the lift line</span>
+            <p id="phrase">Tap bluff for instant bike-park wisdom.</p>
+          </div>
+
+          <button class="bluff-button" id="bluffButton" type="button">
+            <span class="button-icon" aria-hidden="true"></span>
+            <span>Bluff</span>
+          </button>
+
+          <div class="meter" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

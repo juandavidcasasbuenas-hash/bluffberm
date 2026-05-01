@@ -1,12 +1,19 @@
 import "dotenv/config";
 import express from "express";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { createBluff, getRuntimeConfig } from "./lib/gemini.js";
 
 const app = express();
 const port = Number(process.env.PORT || 3000);
+const publicDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "public");
 
 app.use(express.json());
-app.use(express.static("public"));
+app.use(express.static(publicDir));
+
+app.get("/", (_request, response) => {
+  response.sendFile(path.join(publicDir, "index.html"));
+});
 
 app.get("/api/health", (_request, response) => {
   const config = getRuntimeConfig();
